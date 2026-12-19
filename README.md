@@ -4,7 +4,7 @@ A cloud service-model and cost advisor with a 24-hour elasticity simulator. All 
 
 ## Project overview
 **Student:** Bhavesh Pandey  
-**Roll number:** REPLACE_WITH_FULL_ROLL_NUMBER  
+**Roll number:** 2500321530053
 **Problem chosen:** 2 — CloudWise  
 **Summary:** Recommends cloud models, compares monthly costs and simulates elastic scaling.
 
@@ -67,6 +67,7 @@ Set `POSTGRES_URL` in `.env.local` and Vercel environment variables. The app cre
 3. Add `POSTGRES_URL` from a Neon Free project in Vercel Environment Variables.
 4. Deploy and verify `/api/health` (the submission asks for a `/health` endpoint; this project also exposes `/health` through a rewrite).
 5. Keep the deployment available for 7 days after deadline. Do not redeploy after the deadline.
+6. 6.Live Demo: https://cloudwise-abes-hackathon-olive.vercel.app/
 
 ## Important final checks
 - Replace roll number placeholder in README and health route with your actual full roll number.
